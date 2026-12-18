@@ -1,0 +1,123 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.header-title {
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-link {
+  text-decoration: none;
+  color: inherit;
+}
+/* ---------- HOME ---------- */
+.home {
+  padding: 2rem 4rem;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row on desktop */
+  gap: 2rem;
+}
+
+.country-card {
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.country-flag {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.country-info {
+  padding: 1rem;
+}
+
+.country-info h2 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.country-info p {
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+.heart-button {
+  margin-top: 0.75rem;
+  border: none;
+  background: #f2f2f2;
+  border-radius: 4px;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+}
+
+/* ---------- GUESTBOOK ---------- */
+.guestbook {
+  padding: 2rem 4rem;
+  max-width: 600px;
+}
+
+.guestbook-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.5rem 0 3rem;
+}
+
+.guestbook-form input,
+.guestbook-form select,
+.guestbook-form textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.guestbook-form textarea {
+  min-height: 120px;
+}
+
+.guestbook-form button {
+  align-self: flex-start;
+  background: #6c5ce7; /* swap for the purple in style-guide.md */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 600px) {
+  .home,
+  .guestbook {
+    padding: 1.5rem 1rem;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+
+  .header {
+    padding: 1.5rem 1rem;
+  }
+
+  .header-title {
+    font-size: 1rem;
+  }
+}
